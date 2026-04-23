@@ -1,0 +1,61 @@
+{
+  "recipes": [
+    {
+      "title": "djzvhhf",
+      "ingredients": "kdjsksdjcn",
+      "category": "Veg",
+      "cookingTime": 50,
+      "instructions": "ehdblsnknscjns",
+      "id": "7gWNuKPFgf8"
+    },
+    {
+      "title": "djfjdfnzk",
+      "ingredients": "sdncnskc nsdc",
+      "category": "Veg",
+      "cookingTime": 30,
+      "instructions": "jakdksd",
+      "id": "iwkZZ_B3XX4"
+    },
+    {
+      "title": "endkkesndknekndw",
+      "ingredients": "jkwenejnkw",
+      "category": "Veg",
+      "instructions": "wjkdjsjkfenjfnjn",
+      "cookingTime": "80",
+      "id": "EOm1FwY6EOg"
+    },
+    {
+      "title": "ednkesn",
+      "ingredients": "kwje",
+      "category": "Veg",
+      "instructions": "laefnkndsjfk",
+      "cookingTime": "90",
+      "id": "5HL0Lv-opmk"
+    },
+    {
+      "title": "erfesrt",
+      "ingredients": "ertgdfghf",
+      "category": "Non-Veg",
+      "instructions": "hcjcbdbjdsbcdcbsbdbb",
+      "cookingTime": "50",
+      "id": "LDHaXVZSlcc"
+    },
+    {
+      "title": ",shbdhcsndn",
+      "ingredients": "iojsdodsi",
+      "category": "Non-Veg",
+      "instructions": "slmlkdmklmkl",
+      "cookingTime": 5,
+      "id": "woCQWcaWdFU"
+    },
+    {
+      "title": "drgfybg",
+      "ingredients": "dgfthbfv",
+      "category": "Veg",
+      "instructions": "fghg",
+      "cookingTime": 50,
+      "id": "Qrsg1u-4lSw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
