@@ -55,23 +55,23 @@ The **Recipe Book App** is a web application built using **React (Vite)**, **Red
 ---
 
 ## 📁 Folder Structure
-src/
-├── components/
-│ ├── Navbar.jsx
-│ ├── RecipeList.jsx
-│ ├── RecipeForm.jsx
-│ ├── RecipeDetails.jsx
-│ ├── Login.jsx
-│ └── PrivateRoute.jsx
-│
-├── redux/
-│ ├── store.js
-│ ├── reducer.js
-│ └── thunks.js
-│
-├── App.jsx
-├── main.jsx
-└── index.css
+src/<br/>
+├── components/<br/>
+│ ├── Navbar.jsx<br/>
+│ ├── RecipeList.jsx<br/>
+│ ├── RecipeForm.jsx<br/>
+│ ├── RecipeDetails.jsx<br/>
+│ ├── Login.jsx<br/>
+│ └── PrivateRoute.jsx<br/>
+│<br/>
+├── redux/<br/>
+│ ├── store.js<br/>
+│ ├── reducer.js<br/>
+│ └── thunks.js<br/>
+│<br/>
+├── App.jsx<br/>
+├── main.jsx<br/>
+└── index.css<br/>
 
 
 ---
@@ -86,17 +86,14 @@ cd recipe-book
 ## Install Dependencies
 ```
 npm install
-
 ```
 ## Start React App
 ```
 npm run dev
-
 ```
 ## Start JSON Server
 ```
 json-server --watch db.json --port 3000
-
 ```
 ## 🗄️ Sample db.json
 ```
